@@ -216,16 +216,6 @@ This downloads the PyTorch checkpoint, exports `model.onnx`, and copies `config.
 
 ---
 
-## Deploy to Vercel
-
-Gestura is a static Vite app. Vercel is the recommended host because `vercel.json` sets the cross-origin isolation headers required for Transformers.js WASM (`SharedArrayBuffer`).
-
-1. Push this repository to GitHub
-2. Import the project at [vercel.com](https://vercel.com)
-3. Framework preset: **Vite** (build: `npm run build`, output: `dist`)
-4. Add environment variable: `VITE_GEMINI_API_KEY` = your key
-5. Deploy
-
 The included `vercel.json` applies these headers to every route:
 
 - `Cross-Origin-Opener-Policy: same-origin`
